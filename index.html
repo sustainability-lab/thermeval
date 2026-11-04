@@ -332,6 +332,30 @@
             margin-right: auto;
         }
 
+        /* ========== FILM ========== */
+        .film {
+            position: relative;
+            aspect-ratio: 16 / 9;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            background: #151816;
+        }
+
+        .film iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .film-caption {
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
         /* ========== ABSTRACT ========== */
         .abstract-content {
             font-size: 1.05rem;
@@ -916,6 +940,7 @@
         <div class="logo"><span class="logo-bar"></span>ThermEval</div>
         <div class="nav-right">
             <ul class="nav-links">
+                <li><a href="#film">Film</a></li>
                 <li><a href="#abstract">Abstract</a></li>
                 <li><a href="#benchmark">Benchmark</a></li>
                 <li><a href="#dataset">Dataset</a></li>
@@ -978,6 +1003,9 @@
         <a href="https://www.kaggle.com/datasets/shriayush/thermeval" class="btn btn-secondary" target="_blank">
             <i class="fab fa-kaggle"></i> Dataset
         </a>
+        <a href="#film" class="btn btn-secondary">
+            <i class="fab fa-youtube"></i> Film
+        </a>
         <a href="#citation" class="btn btn-secondary">
             <i class="fas fa-quote-left"></i> Cite
         </a>
@@ -993,6 +1021,18 @@
 </div>
 
 <div class="section-divider"></div>
+
+<!-- ==================== FILM ==================== -->
+<section id="film" class="fade-up">
+    <div class="section-label">Film</div>
+    <h2>ThermEval in four minutes</h2>
+    <div class="film">
+        <iframe src="https://www.youtube-nocookie.com/embed/l7RZ6flF4RI?rel=0" title="ThermEval: can AI models read heat? (KDD 2026)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <p class="film-caption">
+        Why thermal images, the benchmark, the dataset and six findings, from the Sustainability Lab at IIT Gandhinagar. Every thermal picture in the film is drawn from ThermEval-D's temperature matrices. <a href="https://youtu.be/l7RZ6flF4RI" target="_blank">Watch in 4K on YouTube</a>.
+    </p>
+</section>
 
 <!-- ==================== ABSTRACT ==================== -->
 <section id="abstract" class="fade-up">
